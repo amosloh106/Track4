@@ -1,4 +1,4 @@
 import sys
 import time
 
-print("Hello Kenichi")
+print("Good day & Hello Kenichi")
